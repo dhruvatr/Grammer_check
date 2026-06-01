@@ -15,7 +15,7 @@ This repository explains the LanguageTool which is a powerful tool that can dete
 ## Features
 
 - Open the app
-- Check the grammer errors, punctuation mistakes, spelling errors and incorrect word usage
+- Check the grammar errors, punctuation mistakes, spelling errors and incorrect word usage
 - Basic example and explanations for using this library
 
 ## Requirements
